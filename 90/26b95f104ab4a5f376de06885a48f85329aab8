@@ -1,0 +1,47 @@
+README.md
+  s_ab4fec8087b5a3::t_5c9c615f977e8b 656,658,674
+docs/openshift/NETEDGE.md
+  s_ab4fec8087b5a3::t_2ac9b2cf0fad6c 208
+evals/core-eval-testing/acp-anthropic/eval-netedge.yaml
+  s_ab4fec8087b5a3::t_bab070edba41d1 1
+evals/core-eval-testing/acp-google/eval-netedge.yaml
+  s_ab4fec8087b5a3::t_d63181a4dc6b9e 1
+evals/core-eval-testing/builtin-anthropic/eval-netedge.yaml
+  s_ab4fec8087b5a3::t_9763c9da2452f8 1
+evals/core-eval-testing/builtin-google/eval-netedge.yaml
+  s_ab4fec8087b5a3::t_3939e4645c1e35 1
+pkg/mcp/netedge_offline_test.go
+  s_ab4fec8087b5a3::t_acef9256d5ff5e 4,7,10,16-19,91-178
+pkg/mcp/testdata/toolsets-netedge-tools.json
+  s_ab4fec8087b5a3::t_51469f0dcc6e8e 112,114,359,423
+pkg/mcpapps/standard.js
+  s_ab4fec8087b5a3::t_180d2c2f14a949 9
+pkg/toolsets/netedge/coredns.go
+  s_ab4fec8087b5a3::t_79c5aeb7c3b115 19,53,57
+pkg/toolsets/netedge/endpoints.go
+  s_ab4fec8087b5a3::t_428836f35a6f96 22,83,87
+pkg/toolsets/netedge/offline.go
+  s_ab4fec8087b5a3::t_0e245975db2331 4-6,8,11,14-40,44,47-50,52-53
+pkg/toolsets/netedge/routes.go
+  s_ab4fec8087b5a3::t_9d9c17345d2417 20,73,77
+pkg/toolsets/netedge/toolset.go
+  s_ab4fec8087b5a3::t_87bb0ab8db9a60 25,28-29,32
+test/browser/standard-apps.spec.mjs
+  s_ab4fec8087b5a3::t_794c9e941462ce 17,28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.19",
+  "base_commit_sha": "9026b95f104ab4a5f376de06885a48f85329aab8",
+  "prompts": {},
+  "sessions": {
+    "s_ab4fec8087b5a3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19c92-a8d0-79f1-86ad-617a9ed95739",
+        "model": "unknown"
+      },
+      "human_author": "bentito <btofel@redhat.com>"
+    }
+  }
+}
