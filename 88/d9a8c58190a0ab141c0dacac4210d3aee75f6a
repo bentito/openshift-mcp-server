@@ -1,0 +1,29 @@
+evals/gemini-agent/agent.yaml
+  s_6064fdf426a36f::t_260777ce7973f1 6
+evals/gemini-agent/eval.yaml
+  s_6064fdf426a36f::t_335a60e77ae5d0 9-12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.19",
+  "base_commit_sha": "88d9a8c58190a0ab141c0dacac4210d3aee75f6a",
+  "prompts": {},
+  "sessions": {
+    "s_6064fdf426a36f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0f347-a755-7190-85e9-a666fb70d6ce",
+        "model": "unknown"
+      },
+      "human_author": "bentito <btofel@redhat.com>"
+    },
+    "s_e92173c18f513d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15a5a-9f96-7751-b15a-7930305c27ed",
+        "model": "unknown"
+      },
+      "human_author": "bentito <btofel@redhat.com>"
+    }
+  }
+}
