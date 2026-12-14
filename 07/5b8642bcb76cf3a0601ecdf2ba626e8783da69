@@ -1,0 +1,29 @@
+docs/openshift/NETEDGE.md
+  s_15dea5d5549d1f::t_edd8814d85e461 92,208-210
+evals/testdata/must-gather/quay-io-openshift-content-sha256-netedge/namespaces/openshift-ingress/endpointslices_extra.yaml
+  s_15dea5d5549d1f::t_62d84730884bb9 1-16
+pkg/mcp/netedge_offline_test.go
+  s_15dea5d5549d1f::t_1597320a668df2 177-183,202-250
+pkg/toolsets/netedge/endpoints.go
+  s_15dea5d5549d1f::t_094689741ccf97 4,6,9,20-38,42,44-46,65,85,94,96-98,100-103,114-115,117-120,170-174
+pkg/toolsets/netedge/offline.go
+  s_15dea5d5549d1f::t_5f62b5efb363ad 31,41-45,49
+pkg/toolsets/netedge/toolset.go
+  s_15dea5d5549d1f::t_e8d69d4d3f951a 29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.19",
+  "base_commit_sha": "075b8642bcb76cf3a0601ecdf2ba626e8783da69",
+  "prompts": {},
+  "sessions": {
+    "s_15dea5d5549d1f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24234-6ab7-7231-b244-51e857bb896e",
+        "model": "unknown"
+      },
+      "human_author": "bentito <btofel@redhat.com>"
+    }
+  }
+}
